@@ -1,6 +1,0 @@
-# Core package is stdlib-only — nothing required for the simulator, tests, or
-# the offline demo (`python scripts/run.py --demo`).
-#
-# Only the LIVE Binance feed needs these:
-websockets>=12.0
-# aiohttp>=3.9   # optional: only if you add a REST snapshot / second venue
